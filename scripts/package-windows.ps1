@@ -59,6 +59,10 @@ try {
     $portableName = "ConverterLab-$version-windows-x64-portable.zip"
     $exeName = "ConverterLab-$version-windows-x64.exe"
     Copy-Item -LiteralPath $installer -Destination (Join-Path $distribution.FullName $setupName) -Force
+    $compactName = "ConverterLab-$version-windows-x64-compact-setup.exe"
+    npm run tauri -- bundle --ci --bundles nsis --target x86_64-pc-windows-msvc --config src-tauri/tauri.compact.conf.json
+    if ($LASTEXITCODE -ne 0) { throw 'Compact NSIS bundle failed.' }
+    Copy-Item -LiteralPath $installer -Destination (Join-Path $distribution.FullName $compactName) -Force
     Copy-Item -LiteralPath $application -Destination (Join-Path $distribution.FullName $exeName) -Force
     $zip = Join-Path $distribution.FullName $portableName
     Compress-Archive -LiteralPath (Get-ChildItem -LiteralPath $portable.FullName | ForEach-Object FullName) -DestinationPath $zip -CompressionLevel Optimal -Force
@@ -67,7 +71,7 @@ try {
     if (-not (Test-Path -LiteralPath $source)) { throw 'Matching FFmpeg source archive is required.' }
     $sourceName = "ConverterLab-$version-ffmpeg-corresponding-source.zip"
     Copy-Item -LiteralPath $source -Destination (Join-Path $distribution.FullName $sourceName) -Force
-    $entries = foreach ($name in $setupName, $portableName, $exeName, $sourceName) {
+    $entries = foreach ($name in $compactName, $setupName, $portableName, $exeName, $sourceName) {
         $path = Join-Path $distribution.FullName $name
         $hash = Get-FileHash -LiteralPath $path -Algorithm SHA256
         '{0}  {1}' -f $hash.Hash.ToLowerInvariant(), $name
