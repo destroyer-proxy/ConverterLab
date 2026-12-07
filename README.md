@@ -9,6 +9,14 @@ ConverterLab is a Windows desktop converter and media downloader. Convert images
 
 ## Install on Windows
 
+**[Windows x64 kurulum dosyasını indir · v0.9.1](https://github.com/destroyer-proxy/ConverterLab/releases/download/v0.9.1/ConverterLab-0.9.1-windows-x64-setup.exe)**
+
+1. İndirilen EXE dosyasını çalıştırıp kurulumu tamamlayın.
+2. Başlat menüsünden **ConverterLab**’ı açın.
+3. Türkçe arayüz için **Settings → Language → Türkçe** seçip kaydedin.
+
+[Sürüm notları, taşınabilir ZIP ve SHA-256 dosyası](https://github.com/destroyer-proxy/ConverterLab/releases/tag/v0.9.1)
+
 Use the x64 NSIS installer for a per-user installation. It includes the media runtime and Microsoft's offline Evergreen WebView2 redistributable. Launch ConverterLab from the Start Menu or the optional desktop shortcut. Uninstall from **Settings → Apps → Installed apps**.
 
 The portable ZIP works on a Windows x64 machine with Microsoft Edge WebView2 Runtime already installed. Extract every file into a writable directory and run `ConverterLab.exe`. Keep the media folder beside the application. The separate release executable is for inspection or deployment into a prepared installation with the runtime files.
