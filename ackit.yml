@@ -1,0 +1,15 @@
+schemaVersion: 1
+scan:
+  exclude:
+    - '.ackit/cache/**'
+    - '.ackit/workflow/journal.jsonl'
+    - '.build/**'
+    - '.media-cache/**'
+    - 'dist/**'
+    - 'node_modules/**'
+    - 'release/**'
+    - 'src-tauri/gen/**'
+    - 'src-tauri/media-runtime/**'
+    - 'src-tauri/download-runtime/**'
+    - 'src-tauri/target/**'
+    - 'third-party/generated/**'

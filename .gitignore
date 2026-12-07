@@ -1,0 +1,15 @@
+/node_modules/
+/dist/
+/release/
+/.build/
+/.media-cache/
+/.ackit/cache/
+/.ackit/workflow/journal.jsonl
+/third-party/generated/
+/src-tauri/target/
+/src-tauri/gen/
+/src-tauri/media-runtime/
+/src-tauri/download-runtime/
+*.log
+.DS_Store
+Thumbs.db

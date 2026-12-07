@@ -1,0 +1,45 @@
+[package]
+name = "converterlab"
+version = "0.9.1"
+description = "Local file conversion for Windows"
+edition = "2024"
+rust-version = "1.100"
+license = "MIT"
+
+[build-dependencies]
+tauri-build = { version = "=2.8.0", features = [] }
+
+[dependencies]
+tauri = { version = "=2.13.0", features = [] }
+tauri-plugin-dialog = "=2.9.0"
+serde = { version = "=1.0.229", features = ["derive"] }
+serde_json = { version = "=1.0.154", features = ["preserve_order"] }
+tempfile = "=3.27.0"
+fs2 = "=0.4.3"
+open = "=5.4.5"
+image = { version = "=0.25.10", default-features = false, features = ["png", "jpeg", "webp", "bmp", "tiff", "ico", "gif", "avif"] }
+resvg = { version = "=0.50.0", default-features = false, features = ["text", "system-fonts"] }
+zip = { version = "=8.6.0", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+tar = "0.4"
+flate2 = "1.1"
+bzip2 = "=0.6.1"
+lzma-rust2 = "=0.26.0"
+csv = "1.4"
+serde_yaml_ng = "=0.10.0"
+quick-xml = "0.39"
+toml = "=1.2.3"
+pdf-extract = "=0.12.1"
+pulldown-cmark = "0.13"
+html2text = "=0.17.4"
+lopdf = { version = "=0.42.0", default-features = false }
+encoding_rs = "=0.8.35"
+roxmltree = "=0.21.1"
+tiff = "0.11"
+ttf-parser = "=0.25.1"
+url = "=2.5.9"
+windows-sys = { version = "=0.61.2", features = ["Win32_Foundation", "Win32_Security", "Win32_System_JobObjects", "Win32_System_Threading"] }
+reqwest = { version = "=0.13.5", default-features = false, features = ["blocking", "json", "rustls"] }
+sha2 = "=0.11.3"
+
+[profile.release]
+strip = "debuginfo"

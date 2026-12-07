@@ -1,0 +1,32 @@
+{
+  "python": {
+    "version": "3.14.10",
+    "file": "python-3.14.10-embed-amd64.zip",
+    "url": "https://www.python.org/ftp/python/3.14.10/python-3.14.10-embed-amd64.zip",
+    "sha256": "90905E64A840557D8C1BC4F5B74DB3D7EE85E3FFB217611CAC1C7813ACEA4159"
+  },
+  "yt-dlp": {
+    "version": "2026.12.6",
+    "cliVersion": "2026.12.06",
+    "file": "yt_dlp.whl",
+    "url": "https://files.pythonhosted.org/packages/0c/76/fe095c284a3f5e2e58d13e3df86a9b0469685e1807472d23a3e8891b7ded/yt_dlp-2026.12.6-py3-none-any.whl",
+    "sha256": "68889FA4CD4A5FC89487CD0C53BB7E33EC1EC8213DF249604A6A6BB7ADDE1992"
+  },
+  "yt-dlp-ejs": {
+    "version": "0.9.0",
+    "file": "yt_dlp_ejs.whl",
+    "url": "https://files.pythonhosted.org/packages/96/5b/283da7401a1450e3da44781dc95c6877ffb66769094e4cccf2a3f5443a66/yt_dlp_ejs-0.9.0-py3-none-any.whl",
+    "sha256": "26645E3C6EF8CF9FE1ECD99FBBC56C4E2571EE00D0E405BF042B8CEEED55659B"
+  },
+  "quickjs": {
+    "version": "0.18.0",
+    "file": "qjs.exe",
+    "url": "https://github.com/quickjs-ng/quickjs/releases/download/v0.18.0/qjs-windows-x86_64.exe",
+    "sha256": "FF03398D74EA6E6BD3A8E58058F7003225ABCAC229D7D57775B7AAAE812A49C7"
+  },
+  "quickjs-license": {
+    "file": "quickjs-NG-LICENSE",
+    "url": "https://raw.githubusercontent.com/quickjs-ng/quickjs/v0.18.0/LICENSE",
+    "sha256": "96F73F9D2A16C21A36B418F06073BE26E7D6D5E7C1BC99756B21A4F2C74EF171"
+  }
+}

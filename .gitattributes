@@ -1,0 +1,3 @@
+*.sh text eol=lf
+*.ps1 text eol=lf
+src-tauri/assets/IBMPlexMono-OFL.txt whitespace=-blank-at-eol
